@@ -1,0 +1,247 @@
+/* ==========================================================================
+   Asi Digital — Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .nav-desktop {
+    gap: 20px;
+  }
+
+  .header-wa-link span {
+    display: none;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .hero-side-card {
+    max-width: 480px;
+  }
+
+  .services-bento .span-8,
+  .services-bento .span-4,
+  .services-bento .span-6 {
+    grid-column: span 6;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 36px;
+  }
+
+  .article-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .article-sidebar {
+    position: static;
+  }
+}
+
+@media (max-width: 960px) {
+  .nav-desktop,
+  .header-wa-link,
+  .header-cta-desktop {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .section {
+    padding-block: 72px;
+  }
+
+  .section-header-split {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .highlights-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .highlight-item {
+    border-right: 0;
+    padding-right: 0;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .highlight-item:nth-last-child(-n+2) {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .split-grid,
+  .page-hero-split,
+  .commerce-layout,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .services-grid,
+  .packages-grid,
+  .principles-grid,
+  .blog-grid,
+  .reviews-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cta-band {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 44px 32px;
+  }
+
+  .summary-sticky {
+    position: static;
+  }
+}
+
+@media (max-width: 680px) {
+  :root {
+    --header-height: 64px;
+  }
+
+  .container {
+    padding-inline: 18px;
+  }
+
+  .section {
+    padding-block: 56px;
+  }
+
+  .hero {
+    min-height: 600px;
+  }
+
+  .hero-content-wrap {
+    padding-block: 64px 96px;
+  }
+
+  .hero-slide img {
+    object-position: 62% center;
+  }
+
+  .hero-cta-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-cta-row .btn {
+    width: 100%;
+  }
+
+  .hero-trust-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .hero-side-card {
+    display: none;
+  }
+
+  .services-grid,
+  .services-bento .span-8,
+  .services-bento .span-4,
+  .services-bento .span-6,
+  .packages-grid,
+  .principles-grid,
+  .process-grid,
+  .blog-grid,
+  .reviews-grid,
+  .form-grid,
+  .payment-methods {
+    grid-template-columns: 1fr;
+    grid-column: span 12;
+  }
+
+  .highlights-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart-row {
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+  }
+
+  .cart-line-total {
+    text-align: left;
+  }
+
+  .panel-card,
+  .modal-dialog {
+    padding: 22px;
+  }
+
+  .cta-band {
+    padding: 36px 24px;
+    border-radius: var(--radius-lg);
+  }
+
+  .cta-band-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .cta-band-actions .btn {
+    width: 100%;
+  }
+
+  /* Keep floating controls compact on mobile (respect 15% sticky height cap) */
+  .floating-stack {
+    right: 14px;
+    bottom: 14px;
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  .fab-btn {
+    height: 44px;
+    min-width: 44px;
+    padding-inline: 12px;
+  }
+
+  .fab-chat span {
+    display: none;
+  }
+
+  .chatbot-panel {
+    right: 14px;
+    bottom: 68px;
+    width: calc(100vw - 28px);
+    max-height: 68vh;
+  }
+
+  .toast-container {
+    left: 14px;
+    right: 14px;
+    bottom: 72px;
+  }
+
+  .toast {
+    max-width: 100%;
+  }
+}
